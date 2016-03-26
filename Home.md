@@ -4,7 +4,4 @@ Dobrodosli na wiki stranicu Tima 9!
 
 2. [Ponuda ](https://github.com/SoftverInzenjeringETFSA/SI2015Tim9/blob/master/Dokumentacija/Ponuda%20softverskog%20rjesenja.pdf)
 
-
-3. [Specifikacija zahtjeva]
-(https://github.com/SoftverInzenjeringETFSA/SI2015Tim9/blob/master/System%20requirements%20specification%20Te9m.pdf)
-
+3.[Specifikacija zahtjeva](https://github.com/SoftverInzenjeringETFSA/SI2015Tim9/blob/master/System-requirements-specification-Te9m%20(1).pdf)
