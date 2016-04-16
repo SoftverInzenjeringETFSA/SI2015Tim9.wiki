@@ -7,3 +7,5 @@ Dobrodosli na wiki stranicu Tima 9!
 3. [Specifikacija zahtjeva](https://github.com/SoftverInzenjeringETFSA/SI2015Tim9/blob/master/SRS-Te9m.pdf)
 
 4. [Dokument dizajna sistema](https://github.com/SoftverInzenjeringETFSA/SI2015Tim9/blob/master/DizajnSistema.pdf)
+
+5. [Specifikacija korisničkog interfejsa](https://github.com/SoftverInzenjeringETFSA/SI2015Tim9/blob/master/Specifikacija%20korisni%C4%8Dkog%20interfejsa.pdf)
