@@ -1,4 +1,8 @@
-Dobrodosli na wiki stranicu Tima 9!
+## Dobrodošli na wiki stranicu Tima 9!
+
+***
+
+**Sadržaj:**
 
 1. [Intervju](https://github.com/SoftverInzenjeringETFSA/SI2015Tim9/blob/master/Dokumentacija/Intervju.pdf)
 
@@ -9,3 +13,5 @@ Dobrodosli na wiki stranicu Tima 9!
 4. [Dokument dizajna sistema](https://github.com/SoftverInzenjeringETFSA/SI2015Tim9/blob/master/DizajnSistema.pdf)
 
 5. [Specifikacija korisničkog interfejsa](https://github.com/SoftverInzenjeringETFSA/SI2015Tim9/blob/master/Specifikacija%20korisni%C4%8Dkog%20interfejsa.pdf)
+
+6. [Uputstvo za razvojno okruženje](https://github.com/SoftverInzenjeringETFSA/SI2015Tim9/blob/master/UputstvoZaRazvojnoOkruzenjeTe9m.pdf)
