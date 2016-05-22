@@ -15,3 +15,4 @@
 5. [Specifikacija korisničkog interfejsa](https://github.com/SoftverInzenjeringETFSA/SI2015Tim9/blob/master/Specifikacija%20korisni%C4%8Dkog%20interfejsa.pdf)
 
 6. [Uputstvo za razvojno okruženje](https://github.com/SoftverInzenjeringETFSA/SI2015Tim9/blob/master/UputstvoZaRazvojnoOkruzenjeTe9m.pdf)
+7. [Instalacija](https://github.com/SoftverInzenjeringETFSA/SI2015Tim9/tree/master/Aplikacija)
